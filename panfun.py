@@ -1,0 +1,10 @@
+import pandas as pd
+df = pd.read_csv('students.csv')
+print("---- HEAD (First 5 Rows) ----")
+print(df.head())
+print("\n---- TAIL (Last 5 Rows) ----")
+print(df.tail())
+print("\n---- INFO ----")
+df.info()
+print("\n---- DESCRIBE ----")
+print(df.describe())
